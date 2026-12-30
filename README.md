@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/Bishal-077/NightEar-Releases">
-      <img src="https://img.shields.io/badge/Featured_App-NightEar_v1.3.0-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="NightEar v1.3.0" />
+      <img src="https://img.shields.io/badge/Featured_App-NightEar_v1.3.1-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="NightEar v1.3.1" />
     </a>
     <img src="https://img.shields.io/badge/Focus-Privacy--First_Apps-38D9A9?style=for-the-badge&labelColor=0D1626" alt="Privacy-First Apps" />
     <img src="https://img.shields.io/badge/Always-Learning_%26_Building-A991FA?style=for-the-badge&labelColor=0D1626" alt="Always Learning & Building" />
@@ -31,7 +31,7 @@ Hi, I'm **Bishal Dey** — a developer focused on building **clean, practical, p
         Android sleep monitor designed to listen <strong>with your screen completely off</strong> and deliver nightly, monthly, and yearly reports of rain, snoring, coughs, wheezing/heavy breathing cues, restless moans, loud speech, and room disturbances — with native PDF export, one-tap Google Keep sharing, and <strong>100% local</strong> privacy.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.3.0-3B82F6?style=flat-square" alt="v1.3.0" />
+        <img src="https://img.shields.io/badge/Release-v1.3.1-3B82F6?style=flat-square" alt="v1.3.1" />
         <img src="https://img.shields.io/badge/Released-Dec_30%2C_2026-11223A?style=flat-square" alt="Dec 30, 2026" />
         <img src="https://img.shields.io/badge/Android-8.0%2B-38D9A9?style=flat-square" alt="Android 8.0+" />
         <img src="https://img.shields.io/badge/Battery-Ultra_Low_Power-F6B44A?style=flat-square" alt="Ultra Low Power" />
