@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/Bishal-077/NightEar-Releases">
-      <img src="https://img.shields.io/badge/Featured_App-NightEar_v1.2.0-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="NightEar v1.2.0" />
+      <img src="https://img.shields.io/badge/Featured_App-NightEar_v1.3.0-3B82F6?style=for-the-badge&logo=android&logoColor=white" alt="NightEar v1.3.0" />
     </a>
     <img src="https://img.shields.io/badge/Focus-Privacy--First_Apps-38D9A9?style=for-the-badge&labelColor=0D1626" alt="Privacy-First Apps" />
     <img src="https://img.shields.io/badge/Always-Learning_%26_Building-A991FA?style=for-the-badge&labelColor=0D1626" alt="Always Learning & Building" />
@@ -28,14 +28,14 @@ Hi, I'm **Bishal Dey** — a developer focused on building **clean, practical, p
     <td>
       <h3>🌙 <a href="https://github.com/Bishal-077/NightEar-Releases">NightEar — On-Device Sleep Sound Monitor</a></h3>
       <p>
-        Android sleep monitor designed to listen <strong>with your screen completely off</strong> and deliver a calm morning timeline of rain, snoring, coughs, wheezing/heavy breathing cues, restless moans, loud speech, and room disturbances — processed <strong>100% locally</strong> with zero cloud uploads.
+        Android sleep monitor designed to listen <strong>with your screen completely off</strong> and deliver nightly, monthly, and yearly reports of rain, snoring, coughs, wheezing/heavy breathing cues, restless moans, loud speech, and room disturbances — with native PDF export, one-tap Google Keep sharing, and <strong>100% local</strong> privacy.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.2.0-3B82F6?style=flat-square" alt="v1.2.0" />
+        <img src="https://img.shields.io/badge/Release-v1.3.0-3B82F6?style=flat-square" alt="v1.3.0" />
         <img src="https://img.shields.io/badge/Released-Dec_30%2C_2026-11223A?style=flat-square" alt="Dec 30, 2026" />
         <img src="https://img.shields.io/badge/Android-8.0%2B-38D9A9?style=flat-square" alt="Android 8.0+" />
         <img src="https://img.shields.io/badge/Battery-Ultra_Low_Power-F6B44A?style=flat-square" alt="Ultra Low Power" />
-        <img src="https://img.shields.io/badge/Size-56.8_KB-60A5FA?style=flat-square" alt="56.8 KB" />
+        <img src="https://img.shields.io/badge/Size-68.8_KB-60A5FA?style=flat-square" alt="68.8 KB" />
       </p>
       <p>
         <a href="https://raw.githubusercontent.com/Bishal-077/NightEar-Releases/main/NightEar.apk"><strong>Download APK</strong></a> ·
